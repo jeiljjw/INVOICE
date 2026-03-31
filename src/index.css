@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+/* Tailwind CSS v4 - RGB 색상 사용 (html2canvas 호환성) */
+@theme {
+  --color-purple-50: rgb(250, 245, 255);
+  --color-purple-100: rgb(243, 232, 255);
+  --color-purple-200: rgb(233, 213, 255);
+  --color-purple-300: rgb(216, 180, 254);
+  --color-purple-400: rgb(192, 132, 252);
+  --color-purple-500: rgb(168, 85, 247);
+  --color-purple-600: rgb(147, 51, 234);
+  --color-purple-700: rgb(126, 34, 206);
+  --color-purple-800: rgb(107, 33, 168);
+  --color-purple-900: rgb(88, 28, 135);
+  
+  --color-blue-50: rgb(239, 246, 255);
+  --color-blue-100: rgb(219, 234, 254);
+  --color-blue-200: rgb(191, 219, 254);
+  --color-blue-300: rgb(147, 197, 253);
+  --color-blue-400: rgb(96, 165, 250);
+  --color-blue-500: rgb(59, 130, 246);
+  --color-blue-600: rgb(37, 99, 235);
+  --color-blue-700: rgb(29, 78, 216);
+  --color-blue-800: rgb(30, 64, 175);
+  --color-blue-900: rgb(30, 58, 138);
+  
+  --color-gray-50: rgb(249, 250, 251);
+  --color-gray-100: rgb(243, 244, 246);
+  --color-gray-200: rgb(229, 231, 235);
+  --color-gray-300: rgb(209, 213, 219);
+  --color-gray-400: rgb(156, 163, 175);
+  --color-gray-500: rgb(107, 114, 128);
+  --color-gray-600: rgb(75, 85, 99);
+  --color-gray-700: rgb(55, 65, 81);
+  --color-gray-800: rgb(31, 41, 55);
+  --color-gray-900: rgb(17, 24, 39);
+  
+  --color-green-50: rgb(240, 253, 244);
+  --color-green-100: rgb(220, 252, 231);
+  --color-green-200: rgb(187, 247, 208);
+  --color-green-300: rgb(134, 239, 172);
+  --color-green-400: rgb(74, 222, 128);
+  --color-green-500: rgb(34, 197, 94);
+  --color-green-600: rgb(22, 163, 74);
+  --color-green-700: rgb(21, 128, 61);
+  --color-green-800: rgb(22, 101, 52);
+  --color-green-900: rgb(20, 83, 45);
+  
+  --color-red-50: rgb(254, 242, 242);
+  --color-red-100: rgb(254, 226, 226);
+  --color-red-200: rgb(254, 202, 202);
+  --color-red-300: rgb(252, 165, 165);
+  --color-red-400: rgb(248, 113, 113);
+  --color-red-500: rgb(239, 68, 68);
+  --color-red-600: rgb(220, 38, 38);
+  --color-red-700: rgb(185, 28, 28);
+  --color-red-800: rgb(153, 27, 27);
+  --color-red-900: rgb(127, 29, 29);
+  
+  --color-yellow-50: rgb(254, 252, 232);
+  --color-yellow-100: rgb(254, 249, 195);
+  --color-yellow-200: rgb(254, 240, 138);
+  --color-yellow-300: rgb(253, 224, 71);
+  --color-yellow-400: rgb(250, 204, 21);
+  --color-yellow-500: rgb(234, 179, 8);
+  --color-yellow-600: rgb(202, 138, 4);
+  --color-yellow-700: rgb(161, 98, 7);
+  --color-yellow-800: rgb(133, 77, 14);
+  --color-yellow-900: rgb(113, 63, 18);
+  
+  --color-orange-50: rgb(255, 247, 237);
+  --color-orange-100: rgb(255, 237, 213);
+  --color-orange-200: rgb(254, 215, 170);
+  --color-orange-300: rgb(253, 186, 116);
+  --color-orange-400: rgb(251, 146, 60);
+  --color-orange-500: rgb(249, 115, 22);
+  --color-orange-600: rgb(234, 88, 12);
+  --color-orange-700: rgb(194, 65, 12);
+  --color-orange-800: rgb(154, 52, 18);
+  --color-orange-900: rgb(124, 45, 18);
+}
+
+/* Custom styles for 3초 인보이스 */
+:root {
+  --primary-gradient: linear-gradient(135deg, #7c3aed 0%, #3b82f6 100%);
+  --primary-color: #7c3aed;
+  --secondary-color: #3b82f6;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Gradient button */
+.btn-gradient {
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(124, 58, 237, 0.3);
+}
+
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+}
+
+/* Card shadow */
+.card-shadow {
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.2s ease;
+}
+
+/* 20-column grid for 55/45 split */
+.grid-cols-20 {
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+}
+
+.col-span-11 {
+  grid-column: span 11 / span 11;
+}
+
+.col-span-9 {
+  grid-column: span 9 / span 9;
+}
